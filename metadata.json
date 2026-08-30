@@ -1,0 +1,6 @@
+{
+  "name": "SupportFlow - AI Support Desk",
+  "description": "Intelligent customer support desk with real-time AI ticket triage, human-in-the-loop review, live agent-customer messaging, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
